@@ -75,7 +75,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/high-angle-baking-delicious-pizza_23-2150235802.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/high-angle-baking-delicious-pizza_23-2150235802.jpg?_wi=1"
       imageAlt="authentic italian restaurant interior"
       avatars={[
         {
@@ -159,7 +159,7 @@ export default function LandingPage() {
           name: "Margherita",
           price: "180 TL",
           variant: "Klasik",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-with-vegetables-arrangement_23-2148574222.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-with-vegetables-arrangement_23-2148574222.jpg?_wi=1",
         },
         {
           id: "p2",
@@ -223,7 +223,7 @@ export default function LandingPage() {
             text: "Rezervasyon Yap",
             href: "#contact",
           },
-          imageSrc: "http://img.b2bpic.net/free-vector/food-icons-pack_23-2147529917.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/food-icons-pack_23-2147529917.jpg?_wi=1",
           imageAlt: "pizza icon minimal",
         },
         {
@@ -241,7 +241,7 @@ export default function LandingPage() {
             text: "Rezervasyon Yap",
             href: "#contact",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-baking-delicious-pizza_23-2150235802.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-baking-delicious-pizza_23-2150235802.jpg?_wi=2",
           imageAlt: "pizza icon minimal",
         },
         {
@@ -259,7 +259,7 @@ export default function LandingPage() {
             text: "Rezervasyon Yap",
             href: "#contact",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-holding-up-dough_23-2148296914.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-holding-up-dough_23-2148296914.jpg?_wi=1",
           imageAlt: "pizza icon minimal",
         },
       ]}
@@ -329,7 +329,7 @@ export default function LandingPage() {
           role: "Gurme",
           company: "Oran",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-baking-delicious-pizza_23-2150235802.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-baking-delicious-pizza_23-2150235802.jpg?_wi=3",
           imageAlt: "Man standing near baked pizza dough with ingredients",
         },
         {
@@ -338,7 +338,7 @@ export default function LandingPage() {
           role: "Müşteri",
           company: "Çankaya",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-holding-up-dough_23-2148296914.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-holding-up-dough_23-2148296914.jpg?_wi=2",
           imageAlt: "Man standing near baked pizza dough with ingredients",
         },
         {
@@ -347,7 +347,7 @@ export default function LandingPage() {
           role: "Müşteri",
           company: "Ankara",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-vector/food-icons-pack_23-2147529917.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/food-icons-pack_23-2147529917.jpg?_wi=2",
           imageAlt: "Man standing near baked pizza dough with ingredients",
         },
         {
@@ -356,7 +356,7 @@ export default function LandingPage() {
           role: "Gurme",
           company: "Oran",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-with-vegetables-arrangement_23-2148574222.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-with-vegetables-arrangement_23-2148574222.jpg?_wi=2",
           imageAlt: "Man standing near baked pizza dough with ingredients",
         },
       ]}
